@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/j/jupyterlab/jupyterlab-{{ version }}.tar.gz
-  sha256: 0d259f4c68f772acc2502ad5b2e9a82413f65dd428d1d72ab6dbbdbccf8b0e69
+  sha256: 149d5b5a026bae10565aaebca4c493a0d1016638781d5ce8aa88dab9c18e5584
 
 build:
   noarch: python
