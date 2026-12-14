@@ -1,5 +1,5 @@
-{% set version = "4.7.0rc1" %}
-{% set jupyter_builder_min = "1.3.1" %}
+{% set version = "4.7.0rc2" %}
+{% set jupyter_builder_min = "1.4.0" %}
 
 package:
   name: jupyterlab
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jupyterlab/jupyterlab-{{ version }}.tar.gz
-  sha256: c2d0e62f906165f6ff5e4bb3e062f30dee1d54f0c8fa5e37a2da02a27bd8b080
+  sha256: 0c67ee0c150af8a0ba88771b842618b1c5e9c73b178eddae18e8230d25f96af9
 
 build:
   noarch: python
